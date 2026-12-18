@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="askora_bg_dark">#FF0A0B0F</color>
+    <color name="askora_surface_dark">#FF12141C</color>
+    <color name="askora_purple">#FF8B5CF6</color>
+    <color name="askora_blue">#FF3B82F6</color>
+</resources>

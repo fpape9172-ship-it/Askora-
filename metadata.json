@@ -1,0 +1,6 @@
+{
+  "name": "ASKORA AI",
+  "description": "ASKORA AI — Une question, une intelligence. Assistant IA propulsé par Gemini avec recherche Google Search en temps réel, sources cliquables, historique local et support multilingue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
